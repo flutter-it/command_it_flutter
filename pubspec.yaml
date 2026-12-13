@@ -1,0 +1,21 @@
+name: command_it_flutter
+description: Flutter widgets and extensions (CommandBuilder and CommandResult.toWidget) for command_it.
+version: 1.0.0
+homepage: https://github.com/flutter-it/command_it_flutter
+repository: https://github.com/flutter-it/command_it_flutter
+funding:
+  - https://github.com/sponsors/escamoteur/
+
+environment:
+  sdk: "^3.10.0"
+  flutter: ">=3.50.0"
+
+dependencies:
+  command_it: ^10.0.0
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  lint: ^2.14.0
