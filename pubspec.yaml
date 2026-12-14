@@ -1,10 +1,15 @@
 name: command_it_flutter
 description: Flutter widgets and extensions (CommandBuilder and CommandResult.toWidget) for command_it.
 version: 1.0.0
+maintainer: Thomas Burkhart (@escamoteur)
 homepage: https://github.com/flutter-it/command_it_flutter
 repository: https://github.com/flutter-it/command_it_flutter
 funding:
   - https://github.com/sponsors/escamoteur/
+
+screenshots:
+  - description: 'command_it_flutter logo'
+    path: command_it.png
 
 environment:
   sdk: "^3.10.0"

@@ -1,3 +1,13 @@
+<img align="left" src="https://github.com/flutter-it/command_it_flutter/blob/main/command_it.png?raw=true" alt="command_it_flutter logo" width="150" style="margin-left: -10px;"/>
+
+<div align="right">
+  <a href="https://www.buymeacoffee.com/escamoteur"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="28" width="120"/></a>
+  <br/>
+  <a href="https://github.com/sponsors/escamoteur"><img src="https://img.shields.io/badge/Sponsor-❤-ff69b4?style=for-the-badge" alt="Sponsor" height="28" width="120"/></a>
+</div>
+
+<br clear="both"/>
+
 # command_it_flutter
 
 Flutter widgets and extensions for [`command_it`](https://pub.dev/packages/command_it) (`CommandBuilder` and `CommandResult.toWidget()`).
